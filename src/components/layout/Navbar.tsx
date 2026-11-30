@@ -11,6 +11,7 @@ const LOGO = '/brand/inspire-college-wordmark.png'
 const NAV = [
   { label: 'Home', href: '/' },
   { label: 'Programs', href: '/programs' },
+  { label: 'HND Courses', href: '/hnd-courses' },
   { label: 'Admissions', href: '/admissions' },
   { label: 'About Us', href: '/about' },
   { label: 'News', href: '/news' },

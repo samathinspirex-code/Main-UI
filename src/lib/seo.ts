@@ -19,52 +19,52 @@ export const PAGES: Record<string, PageSeo> = {
   "/postgraduate-degrees": {
     title: "Postgraduate Degrees",
     description:
-      "Take your career further with an online MBA, MCA, MSc or Level 7 diploma from WINC, ATHE or Jain University, studied alongside your job.",
+      "Postgraduate study at Inspire College: online MBA, MCA, MSc and Level 7 diplomas from WINC, ATHE and Jain University, designed to fit around your job.",
   },
   "/computing-degrees": {
     title: "Computing & IT Degrees",
     description:
-      "Become a software engineer, AI specialist or data analyst. Computing qualifications from Foundation to Master's, built around real industry projects.",
+      "Computing and IT degrees at Inspire College: study software engineering, AI, cyber security and data online, from Foundation to Master's level.",
   },
   "/hnd-courses": {
     title: "HND Courses",
     description:
-      "Finished your A/Ls? Earn a UK HND in two years in AI, software engineering, cyber security, accounting or law, then top up to a full degree.",
+      "Study a UK HND online at Inspire College after your A/Ls. Two-year HNDs in AI, software engineering, cyber security, accounting or law, then top up.",
   },
   "/business-degrees": {
     title: "Business Degrees",
     description:
-      "Prepare to lead in management, finance, marketing or HR with a BBA, B.Com, MBA, top-up degree or business HND recognised in the UK and India.",
+      "Business degrees at Inspire College: online BBA, B.Com, MBA, top-up degrees and business HNDs in management, finance, marketing and HR.",
   },
   "/short-courses": {
     title: "Short Courses",
     description:
-      "Gain a job-ready skill in 4 to 12 weeks. CPD-certified courses in AI tools, digital marketing, data and personal finance for working professionals.",
+      "Inspire College short courses: CPD-certified online training in AI tools, digital marketing, data and personal finance. Job-ready skills in 4–12 weeks.",
   },
   "/programs": {
     title: "Programmes – Foundation, HND, Top-Up Degree & Master's",
     description:
-      "Explore 100% online Foundation, HND, Top-Up Degree, Master's and short courses in Computing, AI and Business. UK-recognised, flexible study.",
+      "All Inspire College programmes: 100% online Foundation, HND, Top-Up Degree, Master's and short courses in Computing, AI and Business. UK-recognised.",
   },
   "/admissions": {
     title: "Admissions – Apply Online",
     description:
-      "Apply to Inspire College in minutes. Tell us what you want to study and a free advisor will guide you through entry requirements and fees.",
+      "Apply to Inspire College online in minutes. Choose your course and a free advisor will guide you through entry requirements, fees and payment plans.",
   },
   "/about": {
     title: "About Us – Sri Lanka's First Tech-Enabled Online College",
     description:
-      "Meet the team behind Inspire College: our story, vision, leadership board and UK partners ATHE and WINC. Based at Shangri-La, Colombo.",
+      "About Inspire College, Sri Lanka's first tech-enabled online college. Meet our leadership board and UK partners ATHE and WINC, based in Colombo.",
   },
   "/news": {
     title: "News & Events",
     description:
-      "Latest news, partnerships and events from Inspire College, including our ATHE and WINC UK partnerships.",
+      "Inspire College news and events: ATHE and WINC UK partnerships, industry workshops, corporate training, open days and new course launches.",
   },
   "/contact": {
     title: "Free Counselling Session",
     description:
-      "Not sure which course is right for you? Speak to an advisor free of charge by phone, WhatsApp or in person at our Colombo office.",
+      "Book a free counselling session with Inspire College. Talk to an advisor by phone, WhatsApp or at our Colombo office about courses, entry and fees.",
   },
   "/privacy-policy": {
     title: "Privacy Policy",

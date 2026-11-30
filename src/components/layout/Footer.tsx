@@ -54,7 +54,7 @@ const F = {
 
 export function Footer() {
   return (
-    <footer className="site-footer" style={{ background: F.bg, borderTop: '4px solid #3F007C' }}>
+    <footer className="site-footer" data-nosnippet style={{ background: F.bg, borderTop: '4px solid #3F007C' }}>
       <div style={{ maxWidth: 1200, margin: '0 auto' }}>
         <div className="site-footer-grid">
 
