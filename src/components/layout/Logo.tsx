@@ -1,10 +1,10 @@
 import Image from "next/image";
 
 const LOGO_SRC = "/brand/inspire-college-wordmark.png";
-// Intrinsic size of the trimmed wordmark (966×160). `height` is the slot the
+// Intrinsic size of the trimmed wordmark (891×160). `height` is the slot the
 // old padded 300×80 logo filled; the trimmed artwork is drawn at 72% of it so
 // the letters stay the same size.
-const LOGO_ASPECT = 966 / 160;
+const LOGO_ASPECT = 891 / 160;
 const INK = 0.72;
 
 export function Logo({ height = 36, light = false }: { height?: number; light?: boolean }) {

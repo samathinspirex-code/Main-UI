@@ -65,7 +65,7 @@ await writeFile(out("public/brand/favicon.ico"), ico);
 const { data: wm, info: wmInfo } = await sharp(await readFile(out("scripts/brand-wordmark-source.webp")))
   .flatten({ background: "#ffffff" }).raw().toBuffer({ resolveWithObject: true });
 const rgba = Buffer.alloc(wmInfo.width * wmInfo.height * 4);
-const GREY = 189; // lightest ink in the artwork ("college")
+const GREY = 154; // lightest ink in the artwork ("college")
 for (let p = 0; p < wmInfo.width * wmInfo.height; p++) {
   const r = wm[p * 3], g = wm[p * 3 + 1], b = wm[p * 3 + 2];
   const a = Math.max(0, Math.min(1, (255 - Math.min(r, g, b) - 3) / (255 - GREY - 3)));
